@@ -1,5 +1,8 @@
 *.wav filter=lfs diff=lfs merge=lfs -text
 *.mp3 filter=lfs diff=lfs merge=lfs -text
-git[[:space:]]lfs[[:space:]]track[[:space:]]*.wav filter=lfs diff=lfs merge=lfs -text
 generator_checkpoint.data-00000-of-00001 filter=lfs diff=lfs merge=lfs -text
+*.data-00000-of-00001 filter=lfs diff=lfs merge=lfs -text
+*.ckpt filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.h5 filter=lfs diff=lfs merge=lfs -text
 WAV[[:space:]]generator/models/generator_checkpoints/**/*.data-00000-of-00001 filter=lfs diff=lfs merge=lfs -text
